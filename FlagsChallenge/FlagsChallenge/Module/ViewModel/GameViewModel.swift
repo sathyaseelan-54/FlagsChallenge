@@ -88,7 +88,7 @@ class GameViewModel: ObservableObject {
                 self.self.shouldShowCorrectAnswer = true
                 self.gameState = .showingResult
                 self.savePlayData()
-                self.timerValue = 3
+                self.timerValue = 10
             }
             else if self.timerValue == 0 && self.gameState == .showingResult {
                 self.timer?.invalidate()
@@ -107,7 +107,7 @@ class GameViewModel: ObservableObject {
         }
         gameState = .showingResult
         savePlayData()
-        timerValue = 3
+        timerValue = 10
     }
     
     func moveToNextQuestion() {
